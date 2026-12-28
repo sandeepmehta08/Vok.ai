@@ -1,0 +1,5 @@
+{
+  "enabledPlugins": {
+    "render@anthropic-plugin-directory": true
+  }
+}

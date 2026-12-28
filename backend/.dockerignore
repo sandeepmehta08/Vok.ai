@@ -1,0 +1,5 @@
+# Packages built on another system would overwrite the ones installed in the image
+node_modules
+npm-debug.log
+src/audio
+test

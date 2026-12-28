@@ -1,0 +1,25 @@
+# Matches the live service: the backend's Dockerfile on the free plan.
+# The database is MongoDB Atlas, so no Render database is needed.
+services:
+  - type: web
+    name: Vok.ai
+    runtime: docker
+    plan: free
+    region: oregon
+    branch: main
+    rootDir: backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Render asks for these when the service is created
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: BASE_URL
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
